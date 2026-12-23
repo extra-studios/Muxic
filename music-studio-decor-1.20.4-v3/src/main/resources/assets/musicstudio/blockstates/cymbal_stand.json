@@ -1,0 +1,1 @@
+{"variants":{"facing=north":{"model":"musicstudio:block/cymbal_stand"},"facing=east":{"model":"musicstudio:block/cymbal_stand","y":90},"facing=south":{"model":"musicstudio:block/cymbal_stand","y":180},"facing=west":{"model":"musicstudio:block/cymbal_stand","y":270}}}

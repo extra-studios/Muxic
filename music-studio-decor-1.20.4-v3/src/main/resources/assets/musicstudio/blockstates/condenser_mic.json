@@ -1,0 +1,1 @@
+{"variants":{"facing=north":{"model":"musicstudio:block/condenser_mic"},"facing=east":{"model":"musicstudio:block/condenser_mic","y":90},"facing=south":{"model":"musicstudio:block/condenser_mic","y":180},"facing=west":{"model":"musicstudio:block/condenser_mic","y":270}}}

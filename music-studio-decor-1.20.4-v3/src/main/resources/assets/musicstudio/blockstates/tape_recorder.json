@@ -1,0 +1,1 @@
+{"variants":{"facing=north":{"model":"musicstudio:block/tape_recorder"},"facing=east":{"model":"musicstudio:block/tape_recorder","y":90},"facing=south":{"model":"musicstudio:block/tape_recorder","y":180},"facing=west":{"model":"musicstudio:block/tape_recorder","y":270}}}

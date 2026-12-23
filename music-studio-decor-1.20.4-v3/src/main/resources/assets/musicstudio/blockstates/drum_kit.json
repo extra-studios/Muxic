@@ -1,0 +1,1 @@
+{"variants":{"facing=north":{"model":"musicstudio:block/drum_kit"},"facing=east":{"model":"musicstudio:block/drum_kit","y":90},"facing=south":{"model":"musicstudio:block/drum_kit","y":180},"facing=west":{"model":"musicstudio:block/drum_kit","y":270}}}

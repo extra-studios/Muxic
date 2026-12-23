@@ -1,0 +1,1 @@
+{"variants":{"facing=north":{"model":"musicstudio:block/saxophone"},"facing=east":{"model":"musicstudio:block/saxophone","y":90},"facing=south":{"model":"musicstudio:block/saxophone","y":180},"facing=west":{"model":"musicstudio:block/saxophone","y":270}}}
