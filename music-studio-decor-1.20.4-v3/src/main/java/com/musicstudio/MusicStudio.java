@@ -57,6 +57,19 @@ public class MusicStudio implements ModInitializer {
         add("hanging_bass_red_star", SoundType.WOOD, 0, 3, 0, 12, 13, 16, 16);
         add("daw_laptop", SoundType.METAL, 7, 2, 0, 3, 14, 10, 13);
         add("daw_monitor", SoundType.METAL, 7, 0, 0, 7, 16, 16, 13);
+        add("midi_pad_controller", SoundType.METAL, 0, 2, 0, 3, 14, 3, 13);
+        add("pedalboard", SoundType.METAL, 0, 0, 0, 4, 16, 4, 12);
+        add("modular_synth", SoundType.METAL, 0, 0, 0, 9, 16, 16, 16);
+        add("amp_stack", SoundType.WOOD, 0, 0, 0, 4, 16, 16, 13);
+        add("subwoofer", SoundType.WOOD, 0, 2, 0, 3, 14, 13, 14);
+        add("patch_bay", SoundType.METAL, 0, 1, 0, 4, 15, 11, 13);
+        add("cable_reel", SoundType.METAL, 0, 2, 0, 3, 14, 12, 13);
+        add("violin", SoundType.WOOD, 0, 4, 0, 6, 12, 16, 13);
+        add("cello", SoundType.WOOD, 0, 2, 0, 6, 14, 16, 14);
+        add("trumpet", SoundType.METAL, 0, 1, 0, 6, 15, 14, 10);
+        add("congas", SoundType.WOOD, 0, 0, 0, 4, 16, 16, 12);
+        add("xylophone", SoundType.METAL, 0, 0, 0, 3, 16, 12, 13);
+        add("grand_piano", SoundType.WOOD, 0, 0, 0, 0, 16, 16, 16);
 
         Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB, new ResourceLocation(MOD_ID, "studio"),
                 FabricItemGroup.builder()

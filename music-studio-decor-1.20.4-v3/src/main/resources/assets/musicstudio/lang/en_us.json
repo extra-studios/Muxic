@@ -34,5 +34,18 @@
   "block.musicstudio.hanging_bass_red_star": "Hanging Bass (Red Star)",
   "block.musicstudio.daw_laptop": "DAW Laptop",
   "block.musicstudio.daw_monitor": "DAW Monitor",
+  "block.musicstudio.midi_pad_controller": "MIDI Pad Controller",
+  "block.musicstudio.pedalboard": "Guitar Pedalboard",
+  "block.musicstudio.modular_synth": "Modular Synth Wall",
+  "block.musicstudio.amp_stack": "Bass Amp Stack",
+  "block.musicstudio.subwoofer": "Studio Subwoofer",
+  "block.musicstudio.patch_bay": "Patch Bay",
+  "block.musicstudio.cable_reel": "Coiled Cable Reel",
+  "block.musicstudio.violin": "Violin",
+  "block.musicstudio.cello": "Cello",
+  "block.musicstudio.trumpet": "Trumpet",
+  "block.musicstudio.congas": "Congas",
+  "block.musicstudio.xylophone": "Xylophone",
+  "block.musicstudio.grand_piano": "Grand Piano",
   "itemGroup.musicstudio": "Music Studio"
 }
