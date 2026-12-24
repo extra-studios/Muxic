@@ -47,5 +47,6 @@
   "block.musicstudio.congas": "Congas",
   "block.musicstudio.xylophone": "Xylophone",
   "block.musicstudio.grand_piano": "Grand Piano",
+  "block.musicstudio.concert_grand_piano": "Concert Grand Piano",
   "itemGroup.musicstudio": "Music Studio"
 }

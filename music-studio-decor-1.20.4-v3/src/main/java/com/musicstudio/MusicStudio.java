@@ -70,6 +70,7 @@ public class MusicStudio implements ModInitializer {
         add("congas", SoundType.WOOD, 0, 0, 0, 4, 16, 16, 12);
         add("xylophone", SoundType.METAL, 0, 0, 0, 3, 16, 12, 13);
         add("grand_piano", SoundType.WOOD, 0, 0, 0, 0, 16, 16, 16);
+        add("concert_grand_piano", SoundType.WOOD, 0, 0, 0, 0, 16, 16, 16);
 
         Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB, new ResourceLocation(MOD_ID, "studio"),
                 FabricItemGroup.builder()
