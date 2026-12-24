@@ -22,5 +22,17 @@
   "block.musicstudio.tape_recorder": "Reel-to-Reel Tape Recorder",
   "block.musicstudio.acoustic_panel": "Acoustic Foam Panel",
   "block.musicstudio.on_air_sign": "On Air Sign",
+  "block.musicstudio.hanging_guitar_red": "Hanging Guitar (Red)",
+  "block.musicstudio.hanging_guitar_gold": "Hanging Guitar (Goldtop)",
+  "block.musicstudio.hanging_guitar_black_v": "Hanging Guitar (Black V)",
+  "block.musicstudio.hanging_guitar_blue": "Hanging Guitar (Blue Offset)",
+  "block.musicstudio.hanging_guitar_purple": "Hanging Guitar (Purple Star)",
+  "block.musicstudio.hanging_bass_sunburst": "Hanging Bass (Natural)",
+  "block.musicstudio.hanging_bass_white": "Hanging Bass (White)",
+  "block.musicstudio.hanging_bass_green": "Hanging Bass (Green)",
+  "block.musicstudio.hanging_bass_blue_v": "Hanging Bass (Blue V)",
+  "block.musicstudio.hanging_bass_red_star": "Hanging Bass (Red Star)",
+  "block.musicstudio.daw_laptop": "DAW Laptop",
+  "block.musicstudio.daw_monitor": "DAW Monitor",
   "itemGroup.musicstudio": "Music Studio"
 }
