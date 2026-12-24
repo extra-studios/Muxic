@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "musicstudio:block/daw_monitor"
+    },
+    "facing=east": {
+      "model": "musicstudio:block/daw_monitor",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "musicstudio:block/daw_monitor",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "musicstudio:block/daw_monitor",
+      "y": 270
+    }
+  }
+}

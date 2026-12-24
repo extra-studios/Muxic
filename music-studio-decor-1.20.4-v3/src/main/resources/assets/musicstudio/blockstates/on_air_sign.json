@@ -1,1 +1,19 @@
-{"variants":{"facing=north":{"model":"musicstudio:block/on_air_sign"},"facing=east":{"model":"musicstudio:block/on_air_sign","y":90},"facing=south":{"model":"musicstudio:block/on_air_sign","y":180},"facing=west":{"model":"musicstudio:block/on_air_sign","y":270}}}
+{
+  "variants": {
+    "facing=north": {
+      "model": "musicstudio:block/on_air_sign"
+    },
+    "facing=east": {
+      "model": "musicstudio:block/on_air_sign",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "musicstudio:block/on_air_sign",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "musicstudio:block/on_air_sign",
+      "y": 270
+    }
+  }
+}

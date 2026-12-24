@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "musicstudio:block/grand_piano"
+    },
+    "facing=east": {
+      "model": "musicstudio:block/grand_piano",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "musicstudio:block/grand_piano",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "musicstudio:block/grand_piano",
+      "y": 270
+    }
+  }
+}

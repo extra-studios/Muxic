@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "musicstudio:block/xylophone"
+    },
+    "facing=east": {
+      "model": "musicstudio:block/xylophone",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "musicstudio:block/xylophone",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "musicstudio:block/xylophone",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "musicstudio:block/hanging_bass_white"
+    },
+    "facing=east": {
+      "model": "musicstudio:block/hanging_bass_white",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "musicstudio:block/hanging_bass_white",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "musicstudio:block/hanging_bass_white",
+      "y": 270
+    }
+  }
+}

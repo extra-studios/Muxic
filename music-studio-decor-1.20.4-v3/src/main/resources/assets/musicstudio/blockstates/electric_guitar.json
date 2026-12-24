@@ -1,1 +1,19 @@
-{"variants":{"facing=north":{"model":"musicstudio:block/electric_guitar"},"facing=east":{"model":"musicstudio:block/electric_guitar","y":90},"facing=south":{"model":"musicstudio:block/electric_guitar","y":180},"facing=west":{"model":"musicstudio:block/electric_guitar","y":270}}}
+{
+  "variants": {
+    "facing=north": {
+      "model": "musicstudio:block/electric_guitar"
+    },
+    "facing=east": {
+      "model": "musicstudio:block/electric_guitar",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "musicstudio:block/electric_guitar",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "musicstudio:block/electric_guitar",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "musicstudio:block/patch_bay"
+    },
+    "facing=east": {
+      "model": "musicstudio:block/patch_bay",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "musicstudio:block/patch_bay",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "musicstudio:block/patch_bay",
+      "y": 270
+    }
+  }
+}

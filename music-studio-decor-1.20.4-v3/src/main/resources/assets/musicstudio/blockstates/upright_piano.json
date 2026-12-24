@@ -1,1 +1,19 @@
-{"variants":{"facing=north":{"model":"musicstudio:block/upright_piano"},"facing=east":{"model":"musicstudio:block/upright_piano","y":90},"facing=south":{"model":"musicstudio:block/upright_piano","y":180},"facing=west":{"model":"musicstudio:block/upright_piano","y":270}}}
+{
+  "variants": {
+    "facing=north": {
+      "model": "musicstudio:block/upright_piano"
+    },
+    "facing=east": {
+      "model": "musicstudio:block/upright_piano",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "musicstudio:block/upright_piano",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "musicstudio:block/upright_piano",
+      "y": 270
+    }
+  }
+}

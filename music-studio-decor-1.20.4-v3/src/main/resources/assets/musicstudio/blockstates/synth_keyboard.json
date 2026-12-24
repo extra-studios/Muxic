@@ -1,1 +1,19 @@
-{"variants":{"facing=north":{"model":"musicstudio:block/synth_keyboard"},"facing=east":{"model":"musicstudio:block/synth_keyboard","y":90},"facing=south":{"model":"musicstudio:block/synth_keyboard","y":180},"facing=west":{"model":"musicstudio:block/synth_keyboard","y":270}}}
+{
+  "variants": {
+    "facing=north": {
+      "model": "musicstudio:block/synth_keyboard"
+    },
+    "facing=east": {
+      "model": "musicstudio:block/synth_keyboard",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "musicstudio:block/synth_keyboard",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "musicstudio:block/synth_keyboard",
+      "y": 270
+    }
+  }
+}

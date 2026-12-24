@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "musicstudio:block/hanging_guitar_gold"
+    },
+    "facing=east": {
+      "model": "musicstudio:block/hanging_guitar_gold",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "musicstudio:block/hanging_guitar_gold",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "musicstudio:block/hanging_guitar_gold",
+      "y": 270
+    }
+  }
+}
