@@ -1,1 +1,3 @@
-{"parent":"musicstudio:block/synth_keyboard"}
+{
+  "parent": "musicstudio:block/synth_keyboard"
+}

@@ -1,1 +1,3 @@
-{"parent":"musicstudio:block/vocal_mic"}
+{
+  "parent": "musicstudio:block/vocal_mic"
+}

@@ -1,1 +1,3 @@
-{"parent":"musicstudio:block/studio_desk"}
+{
+  "parent": "musicstudio:block/studio_desk"
+}

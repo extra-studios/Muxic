@@ -1,1 +1,3 @@
-{"parent":"musicstudio:block/cymbal_stand"}
+{
+  "parent": "musicstudio:block/cymbal_stand"
+}

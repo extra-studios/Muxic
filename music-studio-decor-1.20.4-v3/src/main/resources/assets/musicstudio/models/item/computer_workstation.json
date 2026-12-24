@@ -1,1 +1,3 @@
-{"parent":"musicstudio:block/computer_workstation"}
+{
+  "parent": "musicstudio:block/computer_workstation"
+}

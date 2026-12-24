@@ -1,1 +1,3 @@
-{"parent":"musicstudio:block/headphone_stand"}
+{
+  "parent": "musicstudio:block/headphone_stand"
+}

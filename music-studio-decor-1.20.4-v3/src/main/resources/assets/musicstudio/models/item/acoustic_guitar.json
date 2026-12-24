@@ -1,1 +1,3 @@
-{"parent":"musicstudio:block/acoustic_guitar"}
+{
+  "parent": "musicstudio:block/acoustic_guitar"
+}

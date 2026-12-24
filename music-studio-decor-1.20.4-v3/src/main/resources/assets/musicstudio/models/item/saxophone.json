@@ -1,1 +1,3 @@
-{"parent":"musicstudio:block/saxophone"}
+{
+  "parent": "musicstudio:block/saxophone"
+}

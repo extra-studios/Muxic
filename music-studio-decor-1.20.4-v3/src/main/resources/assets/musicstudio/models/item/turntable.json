@@ -1,1 +1,3 @@
-{"parent":"musicstudio:block/turntable"}
+{
+  "parent": "musicstudio:block/turntable"
+}

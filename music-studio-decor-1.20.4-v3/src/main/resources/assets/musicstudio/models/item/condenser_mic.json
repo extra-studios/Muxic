@@ -1,1 +1,3 @@
-{"parent":"musicstudio:block/condenser_mic"}
+{
+  "parent": "musicstudio:block/condenser_mic"
+}

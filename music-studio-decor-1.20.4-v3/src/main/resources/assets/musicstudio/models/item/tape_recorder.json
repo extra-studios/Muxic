@@ -1,1 +1,3 @@
-{"parent":"musicstudio:block/tape_recorder"}
+{
+  "parent": "musicstudio:block/tape_recorder"
+}

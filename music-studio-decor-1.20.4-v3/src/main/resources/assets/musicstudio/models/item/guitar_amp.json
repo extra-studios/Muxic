@@ -1,1 +1,3 @@
-{"parent":"musicstudio:block/guitar_amp"}
+{
+  "parent": "musicstudio:block/guitar_amp"
+}

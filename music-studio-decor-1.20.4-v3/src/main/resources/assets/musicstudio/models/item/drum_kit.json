@@ -1,1 +1,3 @@
-{"parent":"musicstudio:block/drum_kit"}
+{
+  "parent": "musicstudio:block/drum_kit"
+}

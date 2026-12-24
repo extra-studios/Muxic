@@ -1,1 +1,3 @@
-{"parent":"musicstudio:block/audio_rack"}
+{
+  "parent": "musicstudio:block/audio_rack"
+}
