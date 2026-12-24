@@ -1,39 +1,40 @@
 package com.musicstudio;
 
-import com.mojang.serialization.MapCodec;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
-import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.HorizontalDirectionalBlock;
+import net.minecraft.world.level.block.Mirror;
+import net.minecraft.world.level.block.Rotation;
+import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.StateDefinition;
-import net.minecraft.world.level.storage.loot.LootParams;
+import net.minecraft.world.level.block.state.properties.BlockStateProperties;
+import net.minecraft.world.level.block.state.properties.DirectionProperty;
 import net.minecraft.world.phys.shapes.CollisionContext;
+import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
 
-import java.util.List;
+public class StudioBlock extends Block {
+    public static final DirectionProperty FACING = BlockStateProperties.HORIZONTAL_FACING;
+    private final VoxelShape shape;
 
-/** A decoration block that faces the player, has its own hitbox and drops itself. */
-public class StudioBlock extends HorizontalDirectionalBlock {
-    private final VoxelShape north, east, south, west;
-
-    /** The box is given for a north-facing block, in pixels (0-16). */
-    public StudioBlock(Properties properties, double x1, double y1, double z1, double x2, double y2, double z2) {
+    public StudioBlock(BlockBehaviour.Properties properties,
+                       double x1, double y1, double z1,
+                       double x2, double y2, double z2) {
         super(properties);
-        north = Block.box(x1, y1, z1, x2, y2, z2);
-        east = Block.box(16 - z2, y1, x1, 16 - z1, y2, x2);
-        south = Block.box(16 - x2, y1, 16 - z2, 16 - x1, y2, 16 - z1);
-        west = Block.box(z1, y1, 16 - x2, z2, y2, 16 - x1);
-        registerDefaultState(stateDefinition.any().setValue(FACING, Direction.NORTH));
+        double minX = clamp(x1), minY = clamp(y1), minZ = clamp(z1);
+        double maxX = clamp(x2), maxY = clamp(y2), maxZ = clamp(z2);
+        this.shape = (maxX > minX && maxY > minY && maxZ > minZ)
+                ? Shapes.box(minX / 16.0, minY / 16.0, minZ / 16.0,
+                             maxX / 16.0, maxY / 16.0, maxZ / 16.0)
+                : Shapes.block();
+        this.registerDefaultState(this.stateDefinition.any().setValue(FACING, Direction.NORTH));
     }
 
-    @Override
-    protected MapCodec<? extends HorizontalDirectionalBlock> codec() {
-        // Only used by data-driven block definitions, which these blocks don't use.
-        return simpleCodec(p -> new StudioBlock(p, 0, 0, 0, 16, 16, 16));
+    private static double clamp(double value) {
+        return Math.max(0.0, Math.min(16.0, value));
     }
 
     @Override
@@ -43,21 +44,26 @@ public class StudioBlock extends HorizontalDirectionalBlock {
 
     @Override
     public BlockState getStateForPlacement(BlockPlaceContext context) {
-        return defaultBlockState().setValue(FACING, context.getHorizontalDirection().getOpposite());
+        return this.defaultBlockState().setValue(FACING, context.getHorizontalDirection().getOpposite());
+    }
+
+    @Override
+    public BlockState rotate(BlockState state, Rotation rotation) {
+        return state.setValue(FACING, rotation.rotate(state.getValue(FACING)));
+    }
+
+    @Override
+    public BlockState mirror(BlockState state, Mirror mirror) {
+        return state.rotate(mirror.getRotation(state.getValue(FACING)));
     }
 
     @Override
     public VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
-        return switch (state.getValue(FACING)) {
-            case EAST -> east;
-            case SOUTH -> south;
-            case WEST -> west;
-            default -> north;
-        };
+        return shape;
     }
 
     @Override
-    public List<ItemStack> getDrops(BlockState state, LootParams.Builder params) {
-        return List.of(new ItemStack(this));
+    public VoxelShape getCollisionShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
+        return shape;
     }
 }

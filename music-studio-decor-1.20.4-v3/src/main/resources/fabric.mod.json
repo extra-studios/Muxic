@@ -3,9 +3,10 @@
   "id": "musicstudio",
   "version": "${version}",
   "name": "Music Studio Decor",
-  "description": "Placeable instruments and recording gear for your music studio builds.",
-  "authors": [],
-  "icon": "assets/musicstudio/icon.png",
+  "description": "Decorative instruments and studio equipment for Minecraft.",
+  "authors": [
+    "Music Studio Decor contributors"
+  ],
   "environment": "*",
   "entrypoints": {
     "main": [
@@ -14,7 +15,7 @@
   },
   "depends": {
     "fabricloader": ">=0.15.0",
-    "minecraft": "1.20.4",
+    "minecraft": "~1.20.4",
     "java": ">=17",
     "fabric-api": "*"
   }
