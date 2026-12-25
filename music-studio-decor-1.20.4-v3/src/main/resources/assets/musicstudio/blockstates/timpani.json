@@ -1,0 +1,1 @@
+{"variants":{"facing=north":{"model":"musicstudio:block/timpani"},"facing=east":{"model":"musicstudio:block/timpani","y":90},"facing=south":{"model":"musicstudio:block/timpani","y":180},"facing=west":{"model":"musicstudio:block/timpani","y":270}}}

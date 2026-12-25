@@ -1,0 +1,1 @@
+{"variants":{"facing=north":{"model":"musicstudio:block/headphone_hooks"},"facing=east":{"model":"musicstudio:block/headphone_hooks","y":90},"facing=south":{"model":"musicstudio:block/headphone_hooks","y":180},"facing=west":{"model":"musicstudio:block/headphone_hooks","y":270}}}

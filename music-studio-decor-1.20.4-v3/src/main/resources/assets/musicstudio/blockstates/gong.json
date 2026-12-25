@@ -1,0 +1,1 @@
+{"variants":{"facing=north":{"model":"musicstudio:block/gong"},"facing=east":{"model":"musicstudio:block/gong","y":90},"facing=south":{"model":"musicstudio:block/gong","y":180},"facing=west":{"model":"musicstudio:block/gong","y":270}}}

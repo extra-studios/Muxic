@@ -1,0 +1,1 @@
+{"variants":{"facing=north":{"model":"musicstudio:block/record_shelf"},"facing=east":{"model":"musicstudio:block/record_shelf","y":90},"facing=south":{"model":"musicstudio:block/record_shelf","y":180},"facing=west":{"model":"musicstudio:block/record_shelf","y":270}}}

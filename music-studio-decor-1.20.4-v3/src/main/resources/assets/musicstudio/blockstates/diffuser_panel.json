@@ -1,0 +1,1 @@
+{"variants":{"facing=north":{"model":"musicstudio:block/diffuser_panel"},"facing=east":{"model":"musicstudio:block/diffuser_panel","y":90},"facing=south":{"model":"musicstudio:block/diffuser_panel","y":180},"facing=west":{"model":"musicstudio:block/diffuser_panel","y":270}}}

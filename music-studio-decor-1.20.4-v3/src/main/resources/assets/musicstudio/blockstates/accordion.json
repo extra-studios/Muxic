@@ -1,0 +1,1 @@
+{"variants":{"facing=north":{"model":"musicstudio:block/accordion"},"facing=east":{"model":"musicstudio:block/accordion","y":90},"facing=south":{"model":"musicstudio:block/accordion","y":180},"facing=west":{"model":"musicstudio:block/accordion","y":270}}}
