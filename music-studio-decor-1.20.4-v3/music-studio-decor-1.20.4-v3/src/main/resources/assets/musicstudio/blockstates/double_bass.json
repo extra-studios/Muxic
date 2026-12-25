@@ -1,0 +1,1 @@
+{"variants":{"facing=north":{"model":"musicstudio:block/double_bass"},"facing=east":{"model":"musicstudio:block/double_bass","y":90},"facing=south":{"model":"musicstudio:block/double_bass","y":180},"facing=west":{"model":"musicstudio:block/double_bass","y":270}}}

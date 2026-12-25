@@ -1,0 +1,1 @@
+{"variants":{"facing=north":{"model":"musicstudio:block/flute"},"facing=east":{"model":"musicstudio:block/flute","y":90},"facing=south":{"model":"musicstudio:block/flute","y":180},"facing=west":{"model":"musicstudio:block/flute","y":270}}}

@@ -1,0 +1,1 @@
+{"variants":{"facing=north":{"model":"musicstudio:block/band_poster"},"facing=east":{"model":"musicstudio:block/band_poster","y":90},"facing=south":{"model":"musicstudio:block/band_poster","y":180},"facing=west":{"model":"musicstudio:block/band_poster","y":270}}}

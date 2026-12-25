@@ -1,0 +1,1 @@
+{"variants":{"facing=north":{"model":"musicstudio:block/platinum_record"},"facing=east":{"model":"musicstudio:block/platinum_record","y":90},"facing=south":{"model":"musicstudio:block/platinum_record","y":180},"facing=west":{"model":"musicstudio:block/platinum_record","y":270}}}
