@@ -106,6 +106,24 @@ public class MusicStudio implements ModInitializer {
         add("green_room_sofa", SoundType.WOOL, 0, p -> new SeatBlock(p, 8, 0, 0, 2, 16, 8, 15));
         add("flight_case", SoundType.WOOD, 0, p -> new CaseBlock(p, 1, 1, 3, 15, 11, 13));
         add("led_strip", SoundType.METAL, 10, p -> new LedBlock(p, 0, 13, 14, 16, 15, 16));
+        add("large_mixing_desk", SoundType.METAL, 4, -16, 0, 0, 32, 16, 16);
+        add("producer_desk", SoundType.WOOD, 6, -10, 0, 1, 26, 13, 15);
+        add("outboard_rack", SoundType.METAL, 3, 1, 0, 2, 15, 16, 15);
+        add("preamp_rack", SoundType.METAL, 3, 1, 0, 2, 15, 16, 15);
+        add("red_audio_interface", SoundType.METAL, 0, 1, 0, 4, 15, 6, 12);
+        add("monitor_controller", SoundType.METAL, 0, 4, 0, 5, 12, 5, 12);
+        add("talkback_mic", SoundType.METAL, 0, 4, 0, 4, 12, 16, 11);
+        add("monitor_stand", SoundType.WOOD, 0, 3, 0, 4, 13, 16, 13);
+        add("main_monitor", SoundType.WOOD, 0, 0, 0, 6, 16, 16, 16);
+        add("coffee_table", SoundType.WOOD, 0, -1, 0, 1, 17, 9, 15);
+        add("coffee_machine", SoundType.METAL, 0, 3, 0, 4, 13, 14, 13);
+        add("mini_fridge", SoundType.METAL, 0, 2, 0, 2, 14, 15, 14);
+        add("studio_rug", SoundType.WOOL, 0, 0, 0, 0, 16, 1, 16);
+        add("desk_lamp", SoundType.METAL, 12, 3, 0, 6, 11, 16, 12);
+        add("acoustic_cloud", SoundType.WOOL, 0, 0, 11, 0, 16, 14, 16);
+        add("studio_clock", SoundType.METAL, 0, 2, 3, 13, 14, 15, 16);
+        add("session_whiteboard", SoundType.WOOD, 0, 0, 1, 13, 16, 15, 16);
+        add("leather_sofa", SoundType.WOOL, 0, p -> new SeatBlock(p, 8, 0, 0, 2, 16, 8, 15));
 
         Block door = Registry.register(BuiltInRegistries.BLOCK, new ResourceLocation(MOD_ID, "soundproof_door"),
                 new SoundproofDoorBlock(properties(SoundType.WOOD, 0)));

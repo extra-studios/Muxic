@@ -1,0 +1,1 @@
+{"variants":{"facing=north":{"model":"musicstudio:block/red_audio_interface"},"facing=east":{"model":"musicstudio:block/red_audio_interface","y":90},"facing=south":{"model":"musicstudio:block/red_audio_interface","y":180},"facing=west":{"model":"musicstudio:block/red_audio_interface","y":270}}}

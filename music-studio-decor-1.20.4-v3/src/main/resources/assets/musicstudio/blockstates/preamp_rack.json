@@ -1,0 +1,1 @@
+{"variants":{"facing=north":{"model":"musicstudio:block/preamp_rack"},"facing=east":{"model":"musicstudio:block/preamp_rack","y":90},"facing=south":{"model":"musicstudio:block/preamp_rack","y":180},"facing=west":{"model":"musicstudio:block/preamp_rack","y":270}}}

@@ -1,0 +1,1 @@
+{"variants":{"facing=north":{"model":"musicstudio:block/desk_lamp"},"facing=east":{"model":"musicstudio:block/desk_lamp","y":90},"facing=south":{"model":"musicstudio:block/desk_lamp","y":180},"facing=west":{"model":"musicstudio:block/desk_lamp","y":270}}}

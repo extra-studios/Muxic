@@ -1,0 +1,1 @@
+{"variants":{"facing=north":{"model":"musicstudio:block/leather_sofa"},"facing=east":{"model":"musicstudio:block/leather_sofa","y":90},"facing=south":{"model":"musicstudio:block/leather_sofa","y":180},"facing=west":{"model":"musicstudio:block/leather_sofa","y":270}}}
