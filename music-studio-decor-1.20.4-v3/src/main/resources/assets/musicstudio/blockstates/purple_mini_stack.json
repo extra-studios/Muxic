@@ -1,0 +1,1 @@
+{"variants":{"facing=north":{"model":"musicstudio:block/purple_mini_stack"},"facing=east":{"model":"musicstudio:block/purple_mini_stack","y":90},"facing=south":{"model":"musicstudio:block/purple_mini_stack","y":180},"facing=west":{"model":"musicstudio:block/purple_mini_stack","y":270}}}

@@ -124,6 +124,20 @@ public class MusicStudio implements ModInitializer {
         add("studio_clock", SoundType.METAL, 0, 2, 3, 13, 14, 15, 16);
         add("session_whiteboard", SoundType.WOOD, 0, 0, 1, 13, 16, 15, 16);
         add("leather_sofa", SoundType.WOOL, 0, p -> new SeatBlock(p, 8, 0, 0, 2, 16, 8, 15));
+        add("amp_mic", SoundType.METAL, 0, 3, 0, 3, 13, 12, 16);
+        add("ribbon_mic", SoundType.METAL, 0, 3, 0, 3, 13, 16, 13);
+        add("broadcast_mic", SoundType.METAL, 0, 1, 0, 2, 13, 16, 14);
+        add("drum_mic", SoundType.METAL, 0, 3, 0, 3, 13, 14, 15);
+        add("overhead_mics", SoundType.METAL, 0, 3, 0, 3, 13, 16, 13);
+        add("vintage_mic", SoundType.METAL, 0, 4, 0, 4, 12, 16, 12);
+        add("mini_practice_amp", SoundType.WOOD, 0, 1, 0, 4, 15, 14, 12);
+        add("silver_twin_amp", SoundType.WOOD, 0, -2, 0, 3, 18, 16, 15);
+        add("blue_vintage_combo", SoundType.WOOD, 0, 0, 0, 3, 16, 19, 15);
+        add("bass_combo_amp", SoundType.WOOD, 0, 0, 0, 3, 16, 18, 15);
+        add("guitar_amp_stack", SoundType.WOOD, 0, 0, 0, 3, 16, 32, 15);
+        add("orange_amp_stack", SoundType.WOOD, 0, -1, 0, 3, 17, 31, 15);
+        add("purple_mini_stack", SoundType.WOOD, 0, 1, 0, 3, 15, 32, 15);
+        add("bass_amp_tower", SoundType.WOOD, 0, -2, 0, 3, 18, 30, 15);
 
         Block door = Registry.register(BuiltInRegistries.BLOCK, new ResourceLocation(MOD_ID, "soundproof_door"),
                 new SoundproofDoorBlock(properties(SoundType.WOOD, 0)));

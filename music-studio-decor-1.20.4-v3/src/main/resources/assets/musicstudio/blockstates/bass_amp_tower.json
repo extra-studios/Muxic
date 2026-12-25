@@ -1,0 +1,1 @@
+{"variants":{"facing=north":{"model":"musicstudio:block/bass_amp_tower"},"facing=east":{"model":"musicstudio:block/bass_amp_tower","y":90},"facing=south":{"model":"musicstudio:block/bass_amp_tower","y":180},"facing=west":{"model":"musicstudio:block/bass_amp_tower","y":270}}}

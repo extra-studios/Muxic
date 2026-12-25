@@ -95,5 +95,19 @@
   "block.musicstudio.acoustic_cloud": "Acoustic Cloud",
   "block.musicstudio.studio_clock": "Studio Clock",
   "block.musicstudio.session_whiteboard": "Session Whiteboard",
-  "block.musicstudio.leather_sofa": "Leather Sofa"
+  "block.musicstudio.leather_sofa": "Leather Sofa",
+  "block.musicstudio.amp_mic": "Amp Mic",
+  "block.musicstudio.ribbon_mic": "Ribbon Mic",
+  "block.musicstudio.broadcast_mic": "Broadcast Mic",
+  "block.musicstudio.drum_mic": "Drum Mic",
+  "block.musicstudio.overhead_mics": "Overhead Mics",
+  "block.musicstudio.vintage_mic": "Vintage Mic",
+  "block.musicstudio.mini_practice_amp": "Mini Practice Amp",
+  "block.musicstudio.silver_twin_amp": "Silver Twin Amp",
+  "block.musicstudio.blue_vintage_combo": "Blue Vintage Combo",
+  "block.musicstudio.bass_combo_amp": "Bass Combo Amp",
+  "block.musicstudio.guitar_amp_stack": "Guitar Amp Stack",
+  "block.musicstudio.orange_amp_stack": "Orange Amp Stack",
+  "block.musicstudio.purple_mini_stack": "Purple Mini Stack",
+  "block.musicstudio.bass_amp_tower": "Bass Amp Tower"
 }
